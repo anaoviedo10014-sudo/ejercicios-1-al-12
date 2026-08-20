@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let v = parseFloat(prompt("Ingrese el valor de la compra: "));
+        while (v < 0) {
+            v = parseFloat(prompt("Ingrese un valor valido: "));
+        }
+        if (v < 100000) {
+            alert("El valor de la compra es: " + v + ". No tienes descuento." + " Y el total a pagar es: " + v);
+        }
+        else if (v >= 100000 && v <= 299999) {
+            alert("El valor de la compra es: " + v + ". Tienes un 10% de descuento!! de: " + Math.floor(v*0.10) +" Y el total a pagar es: " + (v - (v * 0.10)));
+        }
+        else {
+            alert("El valor de la compra es: " + v + ". Tienes un 20% de descuento!! de: " + Math.floor(v*0.20) +" Y el total a pagar es: " + (v - (v * 0.20)));
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let vt = 0;
+        let c = 0;
+        let t = 0;
+        let r = "SI";
+        while (r !== "NO") {
+            vt = parseFloat(prompt("Ingrese el valor de la venta: (NO Para terminar)"));
+            t += vt;
+            c++;
+            r = prompt("¿Desea ingresar otra venta?: (SI/NO)").toUpperCase();
+        }
+        console.log("Cantidad de ventas: " + c);
+        console.log("Valor Total: $" + t);
+    </script>
+</body>
+</html>

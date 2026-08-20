@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let e = parseInt(prompt("Ingrese su edad: "));
+        while (e < 0) {
+            e = parseInt(prompt("Ingrese una edad valida: "));
+        }
+        if (e <= 5) {
+            alert("Primera infancia");
+        }
+        else if (e <= 11) {
+            alert("Infancia");
+        }
+        else if (e <= 17) {
+            alert("Adolescente");
+        }
+        else if (e <= 59) {
+            alert("Adulto");
+        }
+        else {
+            alert("Adulto Mayor");
+        }
+    </script>
+</body>
+
+</html>

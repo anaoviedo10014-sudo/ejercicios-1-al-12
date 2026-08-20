@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let n = parseInt(prompt("Ingrese un numero: (0 Para terminar)"));
+        let s = 0;
+        let c = 0;
+        while (n !== 0) {
+            if (n % 10 == 3) {
+                s += n;
+                c++;
+            }
+            n = parseInt(prompt("Ingrese otro numero: "));
+        }
+        if (c > 0) {
+            let p = s / c;
+            console.log("El promedio de los numeros terminados en 3 es: " + p);
+        }
+        else {
+            console.log("No se ingresaron numeros terminados en 3.");
+        }
+    </script>
+</body>
+
+</html>

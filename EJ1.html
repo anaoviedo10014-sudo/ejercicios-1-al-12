@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let n = parseInt(prompt("Ingrese el consumo mensual en kilovatios hora (kWh) : "));
+        while (n < 0) {
+            n = parseInt(prompt("Ingrese un consumo valido: "));
+        }
+        if (n <= 100) {
+            alert("Consumo bajo");
+        }
+        else if (n > 100 && n <= 300) {
+            alert("Consumo medio");
+        }
+        else if (n > 300) {
+            alert("Consumo alto");
+            i++;
+        }
+    </script>
+</body>
+
+</html>

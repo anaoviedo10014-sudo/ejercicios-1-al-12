@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n = parseInt(prompt("Ingrese un numero: (0 para terminar)"));
+        let p = 0;
+        while (n !== 0) {
+            if(n > 0){
+                p++;
+            }
+            n = parseInt(prompt("Ingrese otro numero: "));
+        }
+        console.log("Cantidad de numeros positivos: " + p);
+    </script>
+</body>
+</html>
